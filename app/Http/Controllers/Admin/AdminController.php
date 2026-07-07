@@ -7,9 +7,13 @@ use App\Models\Order;
 use App\Models\Product;
 use App\Models\User;
 use App\Models\Category;
+<<<<<<< HEAD
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
+=======
+use Illuminate\Support\Facades\DB;
+>>>>>>> 776a1be5f0e35e751c2a144fe20b36f617bdac8a
 
 class AdminController extends Controller
 {
@@ -56,6 +60,7 @@ class AdminController extends Controller
             'recentOrders', 'lowStockProducts', 'monthlySales', 'topProducts'
         ));
     }
+<<<<<<< HEAD
 
     public function showPasswordForm()
     {
@@ -75,4 +80,6 @@ class AdminController extends Controller
 
         return redirect()->route('admin.dashboard')->with('success', 'Password updated successfully.');
     }
+=======
+>>>>>>> 776a1be5f0e35e751c2a144fe20b36f617bdac8a
 }

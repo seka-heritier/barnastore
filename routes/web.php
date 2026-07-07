@@ -75,8 +75,11 @@ Route::middleware(['auth', AdminMiddleware::class])->prefix('admin')->name('admi
     // Settings
     Route::get('settings', [AdminSettingController::class, 'index'])->name('settings.index');
     Route::post('settings', [AdminSettingController::class, 'update'])->name('settings.update');
+<<<<<<< HEAD
 
     // Password
     Route::get('password', [AdminController::class, 'showPasswordForm'])->name('password.form');
     Route::post('password', [AdminController::class, 'updatePassword'])->name('password.update');
+=======
+>>>>>>> 776a1be5f0e35e751c2a144fe20b36f617bdac8a
 });

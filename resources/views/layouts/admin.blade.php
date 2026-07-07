@@ -45,9 +45,12 @@
                 <a href="{{ route('admin.settings.index') }}" class="sidebar-link flex items-center space-x-3 px-4 py-3 rounded-lg {{ request()->routeIs('admin.settings.*') ? 'active' : '' }}">
                     <i class="fas fa-cog w-5"></i><span>Settings</span>
                 </a>
+<<<<<<< HEAD
                 <a href="{{ route('admin.password.form') }}" class="sidebar-link flex items-center space-x-3 px-4 py-3 rounded-lg {{ request()->routeIs('admin.password.*') ? 'active' : '' }}">
                     <i class="fas fa-key w-5"></i><span>Change Password</span>
                 </a>
+=======
+>>>>>>> 776a1be5f0e35e751c2a144fe20b36f617bdac8a
             </nav>
             <div class="p-4 border-t border-purple-800 mt-auto">
                 <a href="{{ route('home') }}" class="flex items-center space-x-3 px-4 py-2 text-purple-300 hover:text-white transition">
